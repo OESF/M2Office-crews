@@ -1,0 +1,54 @@
+# クルーの確かめと目録（catalog.json）の作り直し。
+# Pull Request では確かめるだけ。main への push のあとは目録を作り直してコミットする。
+# 確かめのコードは M2Office の公開のリポジトリから取ってきて動かす（このリポジトリには写さない）。
+# 出されたクルーのファイルは読むだけで、実行しない。
+name: catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: このリポジトリを取る
+        uses: actions/checkout@v4
+        with:
+          path: crews
+          fetch-depth: 0
+      - name: M2Office を取る
+        uses: actions/checkout@v4
+        with:
+          repository: OESF/M2Office
+          path: m2office
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: m2office/package-lock.json
+      - name: M2Office の依存を入れる
+        working-directory: m2office
+        run: npm ci --ignore-scripts
+      - name: 確かめる
+        if: github.event_name == 'pull_request'
+        working-directory: m2office
+        run: npm run ext:catalog -- ../crews
+      - name: 目録を作り直す
+        if: github.event_name == 'push'
+        working-directory: m2office
+        run: npm run ext:catalog -- ../crews --write
+      - name: 目録をコミットする
+        if: github.event_name == 'push'
+        working-directory: crews
+        run: |
+          if git diff --quiet -- catalog.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          git commit -m "目録を作り直す"
+          git push

@@ -5,13 +5,13 @@ license: Apache-2.0
 allowed-tools: [calendar.list, tasks.list]
 metadata:
   m2office-id: community.entrance-time
-  version: 1.1.0
+  version: 1.1.1
   m2office-icon: schedules
   author: "M2Office の見本"
   m2office-examples: |
     - 今日の予定と期限の ToDo をまとめて
 ---
-# 朝のまとめ（時刻の入口の見本）
+# 朝のまとめ
 
 今日の予定（`calendar.list`）と、期限が今日までで終わっていない ToDo（`tasks.list`）を読み、5 行ほどにまとめる。
 

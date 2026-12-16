@@ -5,7 +5,7 @@ license: Apache-2.0
 allowed-tools: [x.community.craft-orders.orders.search, x.community.craft-orders.orders.create, x.community.craft-orders.orders.update, x.community.craft-orders.orders.delete, x.community.craft-orders.orders.print]
 metadata:
   m2office-id: community.craft-orders
-  version: 1.1.0
+  version: 1.1.1
   m2office-icon: tool
   author: "M2Office の見本"
   m2office-examples: |
@@ -13,7 +13,7 @@ metadata:
     - 制作中の注文は？
     - 今月の注文の合計は？
 ---
-# 注文と制作（クラフトの工房の見本）
+# 注文と制作
 
 - 注文を足す頼みは「注文」に足す。品物は品目の一覧（基準のデータ）から選ぶ。一覧に無い品物は記録せず、一覧にある品物を答える
 - 金額（単価 × 数）と仕上がりの予定（注文の日 ＋ 制作の日数）は、M2Office が計算する。自分で計算して入れない

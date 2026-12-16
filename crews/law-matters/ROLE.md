@@ -5,7 +5,7 @@ license: Apache-2.0
 allowed-tools: [x.community.law-matters.matters.search, x.community.law-matters.matters.create, x.community.law-matters.matters.update, x.community.law-matters.matters.delete, x.community.law-matters.matters.print, x.community.law-matters.deadlines.search, x.community.law-matters.deadlines.create, x.community.law-matters.deadlines.update, x.community.law-matters.deadlines.delete, x.community.law-matters.deadlines.print]
 metadata:
   m2office-id: community.law-matters
-  version: 1.1.0
+  version: 1.1.1
   m2office-icon: scale
   author: "M2Office の見本"
   m2office-examples: |
@@ -13,7 +13,7 @@ metadata:
     - 来週の期日は？
     - 私の担当の案件で、期日が近いものは？
 ---
-# 案件と期日（法律事務所の見本）
+# 案件と期日
 
 ## 案件
 

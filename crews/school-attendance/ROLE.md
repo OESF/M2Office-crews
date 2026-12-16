@@ -5,7 +5,7 @@ license: Apache-2.0
 allowed-tools: [x.community.school-attendance.students.search, x.community.school-attendance.students.create, x.community.school-attendance.students.update, x.community.school-attendance.students.delete, x.community.school-attendance.students.print, x.community.school-attendance.attendance.search, x.community.school-attendance.attendance.create, x.community.school-attendance.attendance.update, x.community.school-attendance.attendance.delete, x.community.school-attendance.attendance.print]
 metadata:
   m2office-id: community.school-attendance
-  version: 1.1.0
+  version: 1.1.1
   m2office-icon: learn
   author: "M2Office の見本"
   m2office-examples: |
@@ -13,7 +13,7 @@ metadata:
     - 佐藤さんが今日は風邪で欠席
     - 2 組の今月の遅刻は？
 ---
-# 生徒と出欠（学校・教室の見本）
+# 生徒と出欠
 
 ## 生徒
 

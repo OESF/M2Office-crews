@@ -2,35 +2,35 @@
   "extensions": [
     {
       "id": "community.craft-orders",
-      "name": "注文と制作（クラフトの工房の見本）",
+      "name": "注文と制作",
       "description": "手作りの品の注文を受けて記録し、金額と仕上がりの予定を出し、制作の状況に答える",
       "author": "M2Office の見本",
       "license": "Apache-2.0",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "crews/craft-orders",
-      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "commit": "86fc287a86071e08b8ecef111a55cac5cd421d27",
       "icon": "tool"
     },
     {
       "id": "community.entrance-time",
-      "name": "朝のまとめ（時刻の入口の見本）",
+      "name": "朝のまとめ",
       "description": "平日の朝に、今日の予定と期限が今日までの ToDo を短くまとめる",
       "author": "M2Office の見本",
       "license": "Apache-2.0",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "crews/entrance-time",
-      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "commit": "86fc287a86071e08b8ecef111a55cac5cd421d27",
       "icon": "schedules"
     },
     {
       "id": "community.law-matters",
-      "name": "案件と期日（法律事務所の見本）",
+      "name": "案件と期日",
       "description": "法律事務所の案件と期日（裁判の期日・書面の提出期限など）を記録し、近い期日と担当の案件に答える",
       "author": "M2Office の見本",
       "license": "Apache-2.0",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "crews/law-matters",
-      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "commit": "86fc287a86071e08b8ecef111a55cac5cd421d27",
       "icon": "scale"
     },
     {
@@ -46,13 +46,13 @@
     },
     {
       "id": "community.school-attendance",
-      "name": "生徒と出欠（学校・教室の見本）",
+      "name": "生徒と出欠",
       "description": "学校・教室・習い事の生徒と出欠を記録し、今日の欠席と遅刻、生徒ごとの出席の様子に答える",
       "author": "M2Office の見本",
       "license": "Apache-2.0",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "path": "crews/school-attendance",
-      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "commit": "86fc287a86071e08b8ecef111a55cac5cd421d27",
       "icon": "learn"
     }
   ],

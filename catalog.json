@@ -1,4 +1,60 @@
 {
-  "extensions": [],
+  "extensions": [
+    {
+      "id": "community.craft-orders",
+      "name": "注文と制作（クラフトの工房の見本）",
+      "description": "手作りの品の注文を受けて記録し、金額と仕上がりの予定を出し、制作の状況に答える",
+      "author": "M2Office の見本",
+      "license": "Apache-2.0",
+      "version": "1.1.0",
+      "path": "crews/craft-orders",
+      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "icon": "tool"
+    },
+    {
+      "id": "community.entrance-time",
+      "name": "朝のまとめ（時刻の入口の見本）",
+      "description": "平日の朝に、今日の予定と期限が今日までの ToDo を短くまとめる",
+      "author": "M2Office の見本",
+      "license": "Apache-2.0",
+      "version": "1.1.0",
+      "path": "crews/entrance-time",
+      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "icon": "schedules"
+    },
+    {
+      "id": "community.law-matters",
+      "name": "案件と期日（法律事務所の見本）",
+      "description": "法律事務所の案件と期日（裁判の期日・書面の提出期限など）を記録し、近い期日と担当の案件に答える",
+      "author": "M2Office の見本",
+      "license": "Apache-2.0",
+      "version": "1.1.0",
+      "path": "crews/law-matters",
+      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "icon": "scale"
+    },
+    {
+      "id": "community.reservation-desk",
+      "name": "予約の受付",
+      "description": "見学・相談・体験の予約を受け付けて記録し、日ごとの予約と、まだ確定していない予約に答える",
+      "author": "M2Office の見本",
+      "license": "Apache-2.0",
+      "version": "1.1.0",
+      "path": "crews/reservation-desk",
+      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "icon": "calendar"
+    },
+    {
+      "id": "community.school-attendance",
+      "name": "生徒と出欠（学校・教室の見本）",
+      "description": "学校・教室・習い事の生徒と出欠を記録し、今日の欠席と遅刻、生徒ごとの出席の様子に答える",
+      "author": "M2Office の見本",
+      "license": "Apache-2.0",
+      "version": "1.1.0",
+      "path": "crews/school-attendance",
+      "commit": "e14743426df7338e1a91c51c0a7dbe40089af8b9",
+      "icon": "learn"
+    }
+  ],
   "withdrawn": []
 }

@@ -3,7 +3,7 @@
   "list": {
     "columns": [
       "customer",
-      "item",
+      "product",
       "quantity",
       "amount",
       "ready_on",
@@ -15,7 +15,7 @@
     },
     "filters": [
       "status",
-      "item"
+      "product"
     ],
     "sums": [
       "quantity"

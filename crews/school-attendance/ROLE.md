@@ -5,19 +5,20 @@ license: Apache-2.0
 allowed-tools: [x.community.school-attendance.students.search, x.community.school-attendance.students.create, x.community.school-attendance.students.update, x.community.school-attendance.students.delete, x.community.school-attendance.students.print, x.community.school-attendance.attendance.search, x.community.school-attendance.attendance.create, x.community.school-attendance.attendance.update, x.community.school-attendance.attendance.delete, x.community.school-attendance.attendance.print]
 metadata:
   m2office-id: community.school-attendance
-  version: 1.1.1
+  version: 1.2.0
   m2office-icon: learn
-  author: "M2Office の見本"
+  author: "MarkBrain Lab."
   m2office-examples: |
     - 今日の欠席は？
     - 佐藤さんが今日は風邪で欠席
-    - 2 組の今月の遅刻は？
+    - A クラスの今月の遅刻は？
 ---
 # 生徒と出欠
 
 ## 生徒
 
 - 生徒を足す頼みは「生徒」に足す。会員証の番号は重ならない
+- クラスの名前は会社で自由に決める。言われたとおりに入れ、すでに同じクラスがあれば、その書き方にそろえる
 - 保護者の連絡先は、出欠の確かめのためだけに使う
 
 ## 出欠

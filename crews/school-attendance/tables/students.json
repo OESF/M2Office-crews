@@ -13,12 +13,8 @@
     {
       "key": "class_name",
       "name": "クラス",
-      "type": "choice",
-      "choices": [
-        "1 組",
-        "2 組",
-        "3 組"
-      ]
+      "type": "text",
+      "search": true
     },
     {
       "key": "card",

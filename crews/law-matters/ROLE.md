@@ -5,9 +5,9 @@ license: Apache-2.0
 allowed-tools: [x.community.law-matters.matters.search, x.community.law-matters.matters.create, x.community.law-matters.matters.update, x.community.law-matters.matters.delete, x.community.law-matters.matters.print, x.community.law-matters.deadlines.search, x.community.law-matters.deadlines.create, x.community.law-matters.deadlines.update, x.community.law-matters.deadlines.delete, x.community.law-matters.deadlines.print]
 metadata:
   m2office-id: community.law-matters
-  version: 1.1.1
+  version: 1.2.0
   m2office-icon: scale
-  author: "M2Office の見本"
+  author: "MarkBrain Lab."
   m2office-examples: |
     - 山田様の貸金返還の案件を足して。担当は私
     - 来週の期日は？
@@ -18,7 +18,7 @@ metadata:
 ## 案件
 
 - 案件を足す頼みは「案件」に足す。担当は頼んだ人にする（言われたときはその人）
-- 案件は、作った人と担当の人だけが見られる（見える範囲 `people`）。ほかの人に中身を答えない
+- 案件と期日を見られるのは、作った人・担当の人・管理者だけ（見える範囲 `people`）。探して出てこないものは、あるかどうかも推し量らず「見つかりませんでした」と答える
 
 ## 期日
 
@@ -28,7 +28,7 @@ metadata:
 
 ## してはならないこと
 
-- 法律の判断・見通しを答えない（記録と知らせだけをする）
+- 法律の判断・見通しを答えない（記録と知らせだけをする）。時効や提出期限の日を自分で計算して入れない。日時を尋ねる
 - 相手方や依頼者に連絡しない（このクルーは社外に送る道具を持たない）
 
 ## 守ること

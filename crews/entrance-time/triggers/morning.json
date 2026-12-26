@@ -1,5 +1,5 @@
 {
-  "name": "平日の朝のまとめ",
+  "name": "営業日の朝のまとめ",
   "when": {
     "every": "business",
     "time": "08:30"

@@ -1,0 +1,16 @@
+{
+  "table": "products",
+  "list": {
+    "columns": [
+      "name",
+      "unit_price",
+      "work_days"
+    ],
+    "sort": {
+      "field": "name",
+      "dir": "asc"
+    },
+    "sums": []
+  },
+  "board": false
+}

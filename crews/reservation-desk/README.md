@@ -1,22 +1,24 @@
-# 予約の受付（見本）
+# 予約の受付
 
-開発キット（開発者マニュアル 第11章）の見本です。クルーに入れられるものを、ひととおり使っています。
+見学・相談・体験の予約を受けるお店・教室・施設のためのクルーです。電話の予約は話して記録し、Web のフォームの予約は自動で同じ表に入ります。
 
-| 使っているもの | ファイル | 説明 |
-|---|---|---|
-| 業務 | `ROLE.md` | 予約を足す・答える・朝のまとめ |
-| 表 | `tables/reservations.json` | 予約（状態・担当・人数など） |
-| 決まり | `rules/tell-owner.json` | 予約が入ったら担当に知らせる |
-| 時刻の入口 | `triggers/morning.json` | 毎営業日の朝のまとめ |
-| Web のフォームの入口 | `triggers/request-form.json` | 予約のリクエストを受ける |
-| 箱に入れた HTML の画面 | `views/week.json`・`views/week.html` | 1 週間の予約を並べ、その場で確定にする |
-| 会社ごとの設定 | `settings.json` | 受付の担当・1 枠の上限の人数・受け付ける時間 |
-| 評価のケース | `evals/cases.json` | うまくいく場合と、止まるべき場合 |
+- **向いている人**: 見学や相談、体験の予約を、電話と Web の両方で受けている会社
+- **はじめにすること**: 「受付の担当」を決める（決めるまで動きません）
+- **しないこと**: お客さまへの連絡。確定の連絡は担当の人が行います
 
-試し方（M2Office のリポジトリで、`npm run dev` が動いているとき）:
+使い方は [HELP.md](HELP.md) にあります。
 
-```bash
-npm run ext:validate examples/extensions/reservation-desk
-npm run ext:try -- examples/extensions/reservation-desk --watch
-npm run ext:try -- examples/extensions/reservation-desk --yes
-```
+## 中身
+
+クルーに入れられるものを、ひととおり使っています。自分で作るときの手本にもなります。
+
+| ファイル | 中身 |
+|---|---|
+| `ROLE.md` | 予約を足す・答える・朝のまとめ |
+| `tables/reservations.json` | 「予約」の表（状態・担当・人数など） |
+| `rules/tell-owner.json` | 予約が入ったら担当に知らせる決まり |
+| `triggers/morning.json` | 営業日の朝のまとめ |
+| `triggers/request-form.json` | Web のフォーム「予約のリクエスト」 |
+| `views/week.json`・`views/week.html` | 「1 週間の予約」の画面 |
+| `settings.json` | 会社ごとの設定（受付の担当・上限の人数・受け付ける時間） |
+| `evals/cases.json` | 評価のケース |

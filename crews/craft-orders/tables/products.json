@@ -1,0 +1,36 @@
+{
+  "name": "品目",
+  "scope": "shared",
+  "title": "name",
+  "fields": [
+    {
+      "key": "name",
+      "name": "品名",
+      "type": "text",
+      "required": true,
+      "unique": true,
+      "search": true
+    },
+    {
+      "key": "unit_price",
+      "name": "単価",
+      "type": "number",
+      "decimals": 0,
+      "unit": "円",
+      "required": true
+    },
+    {
+      "key": "work_days",
+      "name": "制作日数",
+      "type": "number",
+      "decimals": 0,
+      "unit": "日",
+      "required": true
+    },
+    {
+      "key": "note",
+      "name": "メモ",
+      "type": "longtext"
+    }
+  ]
+}

@@ -10,9 +10,7 @@
       "field": "name",
       "dir": "asc"
     },
-    "filters": [
-      "class_name"
-    ]
+    "filters": []
   },
   "mobile": {
     "fields": [

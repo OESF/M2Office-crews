@@ -11,13 +11,10 @@
       "search": true
     },
     {
-      "key": "item",
+      "key": "product",
       "name": "品物",
-      "type": "choice",
-      "choices_from": {
-        "data": "products",
-        "column": "品名"
-      },
+      "type": "ref",
+      "table": "products",
       "required": true
     },
     {
@@ -40,23 +37,31 @@
       "default": "today"
     },
     {
+      "key": "unit_price",
+      "name": "単価",
+      "type": "number",
+      "decimals": 0,
+      "unit": "円",
+      "required": true
+    },
+    {
       "key": "amount",
       "name": "金額",
       "type": "formula",
-      "formula": "lookup(\"products\", \"品名\", item, \"単価\") * quantity",
+      "formula": "unit_price * quantity",
       "result": "number",
       "unit": "円",
       "examples": [
         {
           "values": {
-            "item": "革の名刺入れ",
+            "unit_price": 6800,
             "quantity": 2
           },
           "expect": 13600
         },
         {
           "values": {
-            "item": "木の器（小）",
+            "unit_price": 3200,
             "quantity": 3
           },
           "expect": 9600
@@ -64,16 +69,24 @@
       ]
     },
     {
+      "key": "work_days",
+      "name": "制作日数",
+      "type": "number",
+      "decimals": 0,
+      "unit": "日",
+      "required": true
+    },
+    {
       "key": "ready_on",
       "name": "仕上がりの予定",
       "type": "formula",
-      "formula": "add_days(ordered_on, lookup(\"products\", \"品名\", item, \"制作日数\"))",
+      "formula": "add_days(ordered_on, work_days)",
       "result": "date",
       "examples": [
         {
           "values": {
-            "item": "革のキーケース",
-            "ordered_on": "2026-12-14"
+            "ordered_on": "2026-12-14",
+            "work_days": 5
           },
           "expect": "2026-12-19"
         }
@@ -90,6 +103,11 @@
         "お渡し済み"
       ],
       "default": "受付"
+    },
+    {
+      "key": "note",
+      "name": "メモ",
+      "type": "longtext"
     }
   ]
 }

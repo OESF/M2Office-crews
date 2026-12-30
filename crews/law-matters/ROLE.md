@@ -7,7 +7,7 @@ metadata:
   m2office-id: community.law-matters
   version: 1.2.0
   m2office-icon: scale
-  author: "MarkBrain Lab."
+  author: "Mark Brain Labs."
   m2office-examples: |
     - 山田様の貸金返還の案件を足して。担当は私
     - 来週の期日は？

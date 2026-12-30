@@ -7,7 +7,7 @@ metadata:
   m2office-id: community.entrance-time
   version: 1.2.0
   m2office-icon: schedules
-  author: "MarkBrain Lab."
+  author: "Mark Brain Labs."
   m2office-examples: |
     - 今日の予定と期限の ToDo をまとめて
 ---

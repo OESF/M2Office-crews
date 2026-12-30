@@ -7,7 +7,7 @@ metadata:
   m2office-id: community.reservation-desk
   version: 1.2.0
   m2office-icon: calendar
-  author: "MarkBrain Lab."
+  author: "Mark Brain Labs."
   m2office-examples: |
     - 明日の 14 時に山田様（2 名）の見学の予約を入れて
     - 今日の予約は？

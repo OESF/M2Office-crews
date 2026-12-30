@@ -7,7 +7,7 @@ metadata:
   m2office-id: community.craft-orders
   version: 2.0.0
   m2office-icon: tool
-  author: "MarkBrain Lab."
+  author: "Mark Brain Labs."
   m2office-examples: |
     - 鈴木様から革の名刺入れを 2 つ注文
     - 制作中の注文は？

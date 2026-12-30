@@ -7,7 +7,7 @@ metadata:
   m2office-id: community.school-attendance
   version: 1.2.0
   m2office-icon: learn
-  author: "MarkBrain Lab."
+  author: "Mark Brain Labs."
   m2office-examples: |
     - 今日の欠席は？
     - 佐藤さんが今日は風邪で欠席
